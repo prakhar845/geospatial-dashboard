@@ -1,0 +1,402 @@
+{
+  "states": {
+    "uttarakhand": {
+      "name": "Uttarakhand",
+      "code": "UK",
+      "capital": "Dehradun",
+      "coordinates": [30.3165, 78.0322],
+      "zoom": 8,
+      "disasters": [
+        {
+          "id": "uk_2013_kedarnath",
+          "event_type": "cloudburst",
+          "location": "Kedarnath",
+          "district": "Rudraprayag",
+          "latitude": 30.7333,
+          "longitude": 79.0667,
+          "event_date": "2013-06-16",
+          "severity": "extreme",
+          "casualties": 6000,
+          "description": "Kedarnath flash floods and landslides",
+          "affected_areas": ["Kedarnath", "Rambara", "Gaurikund"],
+          "economic_loss": 3500000000
+        },
+        {
+          "id": "uk_2021_chamoli",
+          "event_type": "glacial_outburst",
+          "location": "Chamoli",
+          "district": "Chamoli",
+          "latitude": 30.3165,
+          "longitude": 79.0322,
+          "event_date": "2021-02-07",
+          "severity": "high",
+          "casualties": 200,
+          "description": "Chamoli glacial lake outburst flood",
+          "affected_areas": ["Rishiganga", "Dhauliganga", "Tapovan"],
+          "economic_loss": 2000000000
+        },
+        {
+          "id": "uk_2025_badrinath",
+          "event_type": "cloudburst",
+          "location": "Badrinath",
+          "district": "Chamoli",
+          "latitude": 30.7444,
+          "longitude": 79.4944,
+          "event_date": "2025-07-15",
+          "severity": "high",
+          "casualties": 150,
+          "description": "Badrinath cloudburst and flash floods",
+          "affected_areas": ["Badrinath", "Joshimath", "Govindghat"],
+          "economic_loss": 500000000
+        }
+      ]
+    },
+    "kerala": {
+      "name": "Kerala",
+      "code": "KL",
+      "capital": "Thiruvananthapuram",
+      "coordinates": [10.8505, 76.2711],
+      "zoom": 8,
+      "disasters": [
+        {
+          "id": "kl_2018_floods",
+          "event_type": "flood",
+          "location": "Kerala",
+          "district": "Multiple",
+          "latitude": 10.8505,
+          "longitude": 76.2711,
+          "event_date": "2018-08-01",
+          "severity": "extreme",
+          "casualties": 483,
+          "description": "Kerala floods - worst in a century",
+          "affected_areas": ["Kochi", "Thrissur", "Alappuzha", "Pathanamthitta", "Kottayam", "Idukki", "Ernakulam", "Palakkad", "Kozhikode", "Malappuram"],
+          "economic_loss": 31000000000
+        },
+        {
+          "id": "kl_2020_landslide",
+          "event_type": "landslide",
+          "location": "Kerala",
+          "district": "Multiple",
+          "latitude": 10.8505,
+          "longitude": 76.2711,
+          "event_date": "2020-08-07",
+          "severity": "high",
+          "casualties": 65,
+          "description": "Multiple landslides across Kerala",
+          "affected_areas": ["Idukki", "Wayanad", "Kozhikode", "Malappuram", "Kannur"],
+          "economic_loss": 5000000000
+        },
+        {
+          "id": "kl_2019_landslide",
+          "event_type": "landslide",
+          "location": "Kavalappara",
+          "district": "Malappuram",
+          "latitude": 10.8505,
+          "longitude": 76.2711,
+          "event_date": "2019-08-08",
+          "severity": "high",
+          "casualties": 59,
+          "description": "Kavalappara landslide",
+          "affected_areas": ["Kavalappara", "Pothukal"],
+          "economic_loss": 200000000
+        }
+      ]
+    },
+    "assam": {
+      "name": "Assam",
+      "code": "AS",
+      "capital": "Dispur",
+      "coordinates": [26.2006, 92.9376],
+      "zoom": 7,
+      "disasters": [
+        {
+          "id": "as_2020_floods",
+          "event_type": "flood",
+          "location": "Assam",
+          "district": "Multiple",
+          "latitude": 26.2006,
+          "longitude": 92.9376,
+          "event_date": "2020-05-01",
+          "severity": "extreme",
+          "casualties": 123,
+          "description": "Assam floods affecting 2.4 million people",
+          "affected_areas": ["Dhemaji", "Lakhimpur", "Biswanath", "Sonitpur", "Dhubri", "Barpeta", "Bongaigaon", "Kokrajhar", "Goalpara", "Kamrup", "Nalbari", "Baksa"],
+          "economic_loss": 20000000000
+        },
+        {
+          "id": "as_2022_floods",
+          "event_type": "flood",
+          "location": "Assam",
+          "district": "Multiple",
+          "latitude": 26.2006,
+          "longitude": 92.9376,
+          "event_date": "2022-06-15",
+          "severity": "high",
+          "casualties": 45,
+          "description": "Assam floods - monsoon deluge",
+          "affected_areas": ["Dhemaji", "Lakhimpur", "Biswanath", "Sonitpur", "Nagaon", "Morigaon", "Hojai", "Karbi Anglong", "Chirang", "Udalguri"],
+          "economic_loss": 8000000000
+        },
+        {
+          "id": "as_2022_landslide",
+          "event_type": "landslide",
+          "location": "Dima Hasao",
+          "district": "Dima Hasao",
+          "latitude": 25.5000,
+          "longitude": 93.0000,
+          "event_date": "2022-05-13",
+          "severity": "high",
+          "casualties": 3,
+          "description": "Dima Hasao landslide",
+          "affected_areas": ["Haflong", "Maibang"],
+          "economic_loss": 100000000
+        }
+      ]
+    },
+    "odisha": {
+      "name": "Odisha",
+      "code": "OR",
+      "capital": "Bhubaneswar",
+      "coordinates": [20.2961, 85.8245],
+      "zoom": 7,
+      "disasters": [
+        {
+          "id": "or_1999_cyclone",
+          "event_type": "cyclone",
+          "location": "Odisha Coast",
+          "district": "Multiple",
+          "latitude": 20.2961,
+          "longitude": 85.8245,
+          "event_date": "1999-10-29",
+          "severity": "extreme",
+          "casualties": 10000,
+          "description": "Super Cyclone 05B - Odisha's worst natural disaster",
+          "affected_areas": ["Puri", "Cuttack", "Khurda", "Jagatsinghpur", "Bhubaneswar", "Kendrapara", "Bhadrak", "Balasore", "Mayurbhanj", "Keonjhar", "Dhenkanal", "Angul"],
+          "economic_loss": 45000000000
+        },
+        {
+          "id": "or_2019_cyclone_fani",
+          "event_type": "cyclone",
+          "location": "Puri",
+          "district": "Puri",
+          "latitude": 19.8134,
+          "longitude": 85.8312,
+          "event_date": "2019-05-03",
+          "severity": "extreme",
+          "casualties": 89,
+          "description": "Cyclone Fani - extremely severe cyclonic storm",
+          "affected_areas": ["Puri", "Bhubaneswar", "Cuttack", "Khurda"],
+          "economic_loss": 12000000000
+        }
+      ]
+    },
+    "tamil_nadu": {
+      "name": "Tamil Nadu",
+      "code": "TN",
+      "capital": "Chennai",
+      "coordinates": [11.1271, 78.6569],
+      "zoom": 7,
+      "disasters": [
+        {
+          "id": "tn_2015_floods",
+          "event_type": "flood",
+          "location": "Chennai",
+          "district": "Chennai",
+          "latitude": 13.0827,
+          "longitude": 80.2707,
+          "event_date": "2015-12-01",
+          "severity": "extreme",
+          "casualties": 500,
+          "description": "Chennai floods - unprecedented rainfall",
+          "affected_areas": ["Chennai", "Kanchipuram", "Tiruvallur"],
+          "economic_loss": 20000000000
+        },
+        {
+          "id": "tn_2018_cyclone_gaaja",
+          "event_type": "cyclone",
+          "location": "Tamil Nadu Coast",
+          "district": "Multiple",
+          "latitude": 11.1271,
+          "longitude": 78.6569,
+          "event_date": "2018-11-15",
+          "severity": "high",
+          "casualties": 45,
+          "description": "Cyclone Gaja - severe cyclonic storm",
+          "affected_areas": ["Nagapattinam", "Thanjavur", "Pudukkottai", "Ramanathapuram", "Cuddalore", "Karaikal"],
+          "economic_loss": 15000000000
+        },
+        {
+          "id": "tn_2021_cyclone_yaas",
+          "event_type": "cyclone",
+          "location": "Tamil Nadu Coast",
+          "district": "Multiple",
+          "latitude": 11.1271,
+          "longitude": 78.6569,
+          "event_date": "2021-05-26",
+          "severity": "high",
+          "casualties": 20,
+          "description": "Cyclone Yaas - severe cyclonic storm",
+          "affected_areas": ["Chengalpattu", "Kanchipuram", "Tiruvallur", "Villupuram"],
+          "economic_loss": 8000000000
+        },
+        {
+          "id": "tn_2023_heavy_rains",
+          "event_type": "flood",
+          "location": "Tamil Nadu",
+          "district": "Multiple",
+          "latitude": 11.1271,
+          "longitude": 78.6569,
+          "event_date": "2023-12-01",
+          "severity": "moderate",
+          "casualties": 15,
+          "description": "Heavy rains and flooding in multiple districts",
+          "affected_areas": ["Chennai", "Kanchipuram", "Tiruvallur", "Chengalpattu", "Vellore", "Tiruvannamalai"],
+          "economic_loss": 5000000000
+        }
+      ]
+    },
+    "maharashtra": {
+      "name": "Maharashtra",
+      "code": "MH",
+      "capital": "Mumbai",
+      "coordinates": [19.7515, 75.7139],
+      "zoom": 6,
+      "disasters": [
+        {
+          "id": "mh_2005_floods",
+          "event_type": "flood",
+          "location": "Mumbai",
+          "district": "Mumbai",
+          "latitude": 19.0760,
+          "longitude": 72.8777,
+          "event_date": "2005-07-26",
+          "severity": "extreme",
+          "casualties": 1094,
+          "description": "Mumbai floods - 944mm rainfall in 24 hours",
+          "affected_areas": ["Mumbai", "Thane", "Raigad"],
+          "economic_loss": 30000000000
+        },
+        {
+          "id": "mh_2021_cyclone_tauktae",
+          "event_type": "cyclone",
+          "location": "Maharashtra Coast",
+          "district": "Multiple",
+          "latitude": 19.7515,
+          "longitude": 75.7139,
+          "event_date": "2021-05-17",
+          "severity": "high",
+          "casualties": 122,
+          "description": "Cyclone Tauktae - very severe cyclonic storm",
+          "affected_areas": ["Mumbai", "Raigad", "Ratnagiri", "Sindhudurg", "Thane", "Kolhapur", "Sangli", "Satara", "Pune", "Nashik"],
+          "economic_loss": 15000000000
+        }
+      ]
+    },
+    "west_bengal": {
+      "name": "West Bengal",
+      "code": "WB",
+      "capital": "Kolkata",
+      "coordinates": [22.9868, 87.8550],
+      "zoom": 7,
+      "disasters": [
+        {
+          "id": "wb_2020_cyclone_amphan",
+          "event_type": "cyclone",
+          "location": "West Bengal Coast",
+          "district": "Multiple",
+          "latitude": 22.9868,
+          "longitude": 87.8550,
+          "event_date": "2020-05-20",
+          "severity": "extreme",
+          "casualties": 98,
+          "description": "Cyclone Amphan - super cyclonic storm",
+          "affected_areas": ["Kolkata", "North 24 Parganas", "South 24 Parganas", "Howrah", "Hooghly", "East Midnapore", "West Midnapore", "Nadia", "Murshidabad", "Burdwan"],
+          "economic_loss": 13000000000
+        }
+      ]
+    },
+    "gujarat": {
+      "name": "Gujarat",
+      "code": "GJ",
+      "capital": "Gandhinagar",
+      "coordinates": [23.0225, 72.5714],
+      "zoom": 7,
+      "disasters": [
+        {
+          "id": "gj_2001_earthquake",
+          "event_type": "earthquake",
+          "location": "Bhuj",
+          "district": "Kutch",
+          "latitude": 23.2420,
+          "longitude": 70.7381,
+          "event_date": "2001-01-26",
+          "severity": "extreme",
+          "casualties": 20000,
+          "description": "Bhuj earthquake - 7.7 magnitude",
+          "affected_areas": ["Kutch", "Ahmedabad", "Rajkot", "Surat"],
+          "economic_loss": 50000000000
+        },
+        {
+          "id": "gj_2021_cyclone_tauktae",
+          "event_type": "cyclone",
+          "location": "Gujarat Coast",
+          "district": "Multiple",
+          "latitude": 23.0225,
+          "longitude": 72.5714,
+          "event_date": "2021-05-17",
+          "severity": "high",
+          "casualties": 45,
+          "description": "Cyclone Tauktae impact on Gujarat",
+          "affected_areas": ["Porbandar", "Junagadh", "Amreli", "Bhavnagar", "Rajkot", "Surendranagar", "Botad", "Gir Somnath", "Devbhoomi Dwarka"],
+          "economic_loss": 8000000000
+        }
+      ]
+    },
+    "himachal_pradesh": {
+      "name": "Himachal Pradesh",
+      "code": "HP",
+      "capital": "Shimla",
+      "coordinates": [31.1048, 77.1734],
+      "zoom": 8,
+      "disasters": [
+        {
+          "id": "hp_2023_landslides",
+          "event_type": "landslide",
+          "location": "Himachal Pradesh",
+          "district": "Multiple",
+          "latitude": 31.1048,
+          "longitude": 77.1734,
+          "event_date": "2023-08-01",
+          "severity": "high",
+          "casualties": 400,
+          "description": "Himachal Pradesh landslides and flash floods",
+          "affected_areas": ["Shimla", "Kullu", "Mandi", "Kangra", "Chamba", "Solan", "Una", "Bilaspur", "Hamirpur", "Sirmaur"],
+          "economic_loss": 10000000000
+        }
+      ]
+    },
+    "jammu_kashmir": {
+      "name": "Jammu and Kashmir",
+      "code": "JK",
+      "capital": "Srinagar",
+      "coordinates": [33.7782, 76.5762],
+      "zoom": 7,
+      "disasters": [
+        {
+          "id": "jk_2014_floods",
+          "event_type": "flood",
+          "location": "Kashmir Valley",
+          "district": "Multiple",
+          "latitude": 33.7782,
+          "longitude": 76.5762,
+          "event_date": "2014-09-01",
+          "severity": "extreme",
+          "casualties": 300,
+          "description": "Kashmir floods - worst in 60 years",
+          "affected_areas": ["Srinagar", "Anantnag", "Pulwama", "Baramulla", "Kupwara", "Bandipora", "Ganderbal", "Kulgam", "Shopian", "Budgam"],
+          "economic_loss": 16000000000
+        }
+      ]
+    }
+  }
+}
