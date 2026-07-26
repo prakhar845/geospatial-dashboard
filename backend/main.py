@@ -5,7 +5,7 @@ FastAPI application for geospatial data processing and urban planning
 
 from fastapi import FastAPI, HTTPException, Depends, UploadFile, File
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, Response
 import uvicorn
 import os
 from dotenv import load_dotenv
@@ -70,6 +70,10 @@ async def root():
 async def health_check():
     """Health check endpoint"""
     return {"status": "healthy", "service": "geospatial-dashboard"}
+
+@app.get("/favicon.ico", include_in_schema=False)
+async def favicon():
+    return Response(content=b"", media_type="image/x-icon")
 
 if __name__ == "__main__":
     uvicorn.run(
